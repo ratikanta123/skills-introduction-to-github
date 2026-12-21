@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f5f5ff">
+    <meta name="description" content="A playful, bite-sized adventure learning Python for AI.">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <title>Py Quest — Python for AI</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Py Quest home">
+          <span class="brand-mark" aria-hidden="true">Py</span>
+          <span>py<span class="brand-spark">✦</span>quest</span>
+        </a>
+        <div class="progress-pill" aria-label="Your learning progress">
+          <span aria-hidden="true">⚡</span>
+          <span id="xp-count">0 XP</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="welcome" aria-labelledby="welcome-title">
+          <div class="welcome-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR AI ADVENTURE STARTS HERE</p>
+            <h1 id="welcome-title">Make Python<br>your <span>superpower.</span></h1>
+            <p class="welcome-description">Tiny lessons. Big brain energy. Learn how Python helps AI see patterns in the world.</p>
+            <div class="hero-meta">
+              <span>🧠 Beginner friendly</span>
+              <span>⏱️ 3 min a lesson</span>
+            </div>
+          </div>
+          <div class="mascot" aria-hidden="true">
+            <span class="mascot-orbit orbit-one">✦</span>
+            <span class="mascot-orbit orbit-two">✧</span>
+            <div class="robot">
+              <div class="robot-antenna"></div>
+              <div class="robot-face">
+                <i></i><i></i>
+                <span class="robot-smile"></span>
+              </div>
+              <div class="robot-body"><span>AI</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="lesson-area" aria-labelledby="lesson-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">YOUR LEARNING PATH</p>
+              <h2 id="lesson-title">Pick up where you left off</h2>
+            </div>
+            <span id="lesson-count" class="lesson-count">0 / 3 done</span>
+          </div>
+          <div id="lesson-list" class="lesson-list" aria-label="Lessons"></div>
+          <article id="challenge" class="challenge" aria-live="polite"></article>
+        </section>
+      </main>
+
+      <footer>
+        <span>Made for curious minds</span>
+        <span class="footer-heart" aria-hidden="true">♥</span>
+        <span>One little step at a time</span>
+      </footer>
+    </div>
+    <script src="app.js" defer></script>
+  </body>
+</html>

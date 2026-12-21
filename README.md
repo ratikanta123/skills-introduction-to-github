@@ -2,6 +2,25 @@
 
 _Get started using GitHub in less than an hour._
 
+## Py Quest: Python for AI
+
+This repository also includes **Py Quest**, a playful, mobile-friendly app with short interactive lessons on Python concepts behind AI. Complete challenges to earn XP; your progress is saved on your device.
+
+### Run the app
+
+Serve the repository root over HTTP, then open it in a browser:
+
+```sh
+python3 -m http.server 8000
+```
+
+Visit [http://localhost:8000](http://localhost:8000). To install it on a phone, host it over HTTPS and open the URL on your device:
+
+- **Android:** In Chrome, open the browser menu and choose **Install app** or **Add to Home screen**.
+- **iPhone/iPad:** In Safari, tap **Share**, then **Add to Home Screen**.
+
+The app is installable and caches its lessons for offline use after its first successful load.
+
 ## Welcome
 
 People use GitHub to build some of the most advanced technologies in the world. Whether you’re visualizing data or building a new game, there’s a whole community and set of tools on GitHub that can help you do it even better. GitHub Skills’ “Introduction to GitHub” exercise guides you through everything you need to start contributing in less than an hour.

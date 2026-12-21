@@ -1,0 +1,17 @@
+{
+  "name": "Py Quest — Python for AI",
+  "short_name": "Py Quest",
+  "description": "A playful, bite-sized adventure learning Python for AI.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f5ff",
+  "theme_color": "#f5f5ff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
